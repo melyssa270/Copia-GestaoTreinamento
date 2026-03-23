@@ -21,6 +21,10 @@ const Chat = lazy(() => import('@/app/(admin)/apps/chat/page'));
 const Calendar = lazy(() => import('@/app/(admin)/apps/calendar/page'));
 const Email = lazy(() => import('@/app/(admin)/apps/email/page'));
 const FileManager = lazy(() => import('@/app/(admin)/apps/file-manager/page'));
+const DashboardPage = lazy(() => import('@/app/(admin)/apps/dashboard/page'));
+const FinishedCourses = lazy(() => import('@/app/(admin)/apps/finished-courses/page'));
+const Trainings = lazy(() => import('@/app/(admin)/apps/trainings/page'));
+const Configs = lazy(() => import('@/app/(admin)/apps/configs/page'));
 
 // pages
 const StarterPage = lazy(() => import('@/app/(admin)/pages/starter-page/page'));
@@ -184,6 +188,22 @@ const appsRoutes = [{
   path: '/apps/file-manager',
   name: 'File Manager',
   element: <FileManager />
+}, {
+  path: '/apps/dashboard',
+  name: 'Dashboard',
+  element: <DashboardPage />
+}, {
+  path: '/apps/finished-courses',
+  name: 'Cursos finalizados',
+  element: <FinishedCourses />
+}, {
+  path: '/apps/trainings',
+  name: 'Treinamentos',
+  element: <Trainings />
+}, {
+  path: '/apps/configs',
+  name: 'Configurações',
+  element: <Configs />
 }, {
   path: '/apps/Projects',
   name: 'Projects',

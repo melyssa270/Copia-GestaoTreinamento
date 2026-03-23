@@ -1,4 +1,32 @@
-export const MENU_ITEMS = [{
+export const MENU_ITEMS = [{ 
+  key: 'gestao-treinamento',
+  label: 'Gestão de treinamento',
+  isTitle: true
+}, {
+  key: 'dashboard',
+  label: 'Dashboard',
+  icon: 'tabler:meteor',
+  url: '/apps/dashboard'
+}, {
+  key: 'finished-courses',
+  label: 'Cursos Finalizados',
+  icon: 'tabler:book',
+  url: '/apps/finished-courses'
+}, {
+  key: 'trainings',
+  label: 'Treinamentos',
+  icon: 'tabler:school',
+  url: '/apps/trainings'
+},  {
+  key: 'configs',
+  label: 'Configurações',
+  icon: 'tabler:settings',
+  url: '/apps/configs'
+},   {
+  key: 'outras-coisas',
+  label: 'Outras coisas',
+  isTitle: true
+},  {
   key: 'dashboard',
   label: 'Gráficos',
   icon: 'tabler:dashboard',
@@ -43,7 +71,7 @@ export const MENU_ITEMS = [{
   label: 'Gerenciador de Arquivos',
   icon: 'tabler:folders',
   url: '/apps/file-manager'
-}, {
+},{
   key: 'projects',
   label: 'Projetos',
   icon: 'tabler:briefcase',
